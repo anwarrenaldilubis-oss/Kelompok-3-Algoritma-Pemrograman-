@@ -1,0 +1,45 @@
+﻿id_kegiatan,kelompok,stambuk,kom,kode_mk,mata_kuliah,sks,kelas_krs,dosen,pengajar_key,hari,mulai,selesai,ruangan_krs
+A01,A,2025,A,TIK2101,Organisasi dan Arsitektur Komputer,2,3/A,"Dr. Syahriol Sitorus, S.Si, M.I.T.",syahriol_sitorus,Jumat,13:30,15:10,I05.2.1.7
+A02,A,2025,A,TIK2112,Praktikum Manajemen Proyek TI,2,3/A,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",zulhamsyah_fachrurrazi_nasution,Jumat,08:50,10:30,I05.2.1.6
+A03,A,2025,A,TIK2111,Manajemen Proyek TI,1,3/A,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",zulhamsyah_fachrurrazi_nasution,Jumat,08:00,08:50,I04.2.2.1
+A04,A,2025,A,TIK2107,Algoritma dan Pemrograman,1,3/A,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Kamis,13:30,14:20,I05.2.1.7
+A05,A,2025,A,TIK2110,Interaksi Manusia dan Komputer,2,3/A,"Reza Taqyuddin, M.Kom.",reza_taqyuddin,Kamis,14:20,16:00,I05.2.2.16
+A06,A,2025,A,TIK2109,Pengantar Sistem Operasi,2,3/A,"Dra. Normalina Napitupulu, M.Sc.",normalina_napitupulu,Rabu,13:30,15:10,I05.2.1.7
+A07,A,2025,A,TIK2105,Pemrograman Web,1,3/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.; Padlian Chairi",yudhistira_adhitya_pratama;padlian_chairi,Selasa,14:20,15:10,I09.3.2.3
+A08,A,2025,A,TIK2103,Struktur Data,1,3/A,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",mohammad_andri_budiman,Kamis,08:30,09:20,102
+A09,A,2025,A,TIK2108,Praktikum Algoritma dan Pemrograman,2,3/A,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Selasa,10:30,12:10,Laboratorium Komputer
+A10,A,2025,A,TIK2104,Praktikum Struktur Data,2,3/A,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",mohammad_andri_budiman,Selasa,08:00,09:40,Lab Komputer A
+A11,A,2025,A,TIK2102,Aljabar Linier,2,3/A,"Asima Manurung, S.Si, M.Si.",asima_manurung,Senin,13:30,15:10,R.B.3
+A12,A,2025,A,TIK2106,Praktikum Pemrograman Web,2,3/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",yudhistira_adhitya_pratama,Senin,10:30,12:10,Laboratorium Komputer
+B01,B,2025,B,TIK2112,Praktikum Manajemen Proyek TI,2,3/B,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",zulhamsyah_fachrurrazi_nasution,Jumat,14:20,16:00,R.B.2
+B02,B,2025,B,TIK2111,Manajemen Proyek TI,1,3/B,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",zulhamsyah_fachrurrazi_nasution,Jumat,13:30,14:20,R.B.2
+B03,B,2025,B,TIK2101,Organisasi dan Arsitektur Komputer,2,3/B,"Dr. Syahriol Sitorus, S.Si, M.I.T.",syahriol_sitorus,Jumat,09:40,11:20,R.B.3
+B04,B,2025,B,TIK2104,Praktikum Struktur Data,2,3/B,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",mohammad_andri_budiman,Kamis,10:30,12:10,Lab Komputer A
+B05,B,2025,B,TIK2110,Interaksi Manusia dan Komputer,2,3/B,"Reza Taqyuddin, M.Kom.",reza_taqyuddin,Kamis,16:00,17:40,I05.2.1.7
+B06,B,2025,B,TIK2109,Pengantar Sistem Operasi,2,3/B,"Dra. Normalina Napitupulu, M.Sc.",normalina_napitupulu,Rabu,15:10,16:50,I05.2.1.7
+B07,B,2025,B,TIK2108,Praktikum Algoritma dan Pemrograman,2,3/B,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Rabu,08:00,09:40,Laboratorium Komputer
+B08,B,2025,B,TIK2103,Struktur Data,1,3/B,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",mohammad_andri_budiman,Kamis,13:30,14:20,102
+B09,B,2025,B,TIK2105,Pemrograman Web,1,3/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.; Padlian Chairi",yudhistira_adhitya_pratama;padlian_chairi,Selasa,13:30,14:20,I09.3.2.3
+B10,B,2025,B,TIK2106,Praktikum Pemrograman Web,2,3/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",yudhistira_adhitya_pratama,Selasa,08:00,09:40,Laboratorium Komputer
+B11,B,2025,B,TIK2102,Aljabar Linier,2,3/B,"Asima Manurung, S.Si, M.Si.",asima_manurung,Senin,15:10,16:50,R.B.2
+B12,B,2025,B,TIK2107,Algoritma dan Pemrograman,1,3/B,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Kamis,14:20,15:10,I05.2.1.7
+C01,C,2026,A,USU1001,Manajemen Bisnis,3,1/A,"Dr. Dra. Nisrul Irawati, MBA.",nisrul_irawati,Rabu,11:30,14:00,B-307
+C02,C,2026,A,USU1109,Pendidikan Pancasila,2,1/A,"Gary Timothy Hasian Purba, S.IP, M.IP.",gary_timothy_hasian_purba,Selasa,16:10,17:50,B-307
+C03,C,2026,A,USU1102,Pendidikan Agama Protestan,2,1/A,"Ance Marintan D. Sitohang, S.P, M.Div, M.Th.",ance_marintan_d_sitohang,Jumat,08:00,09:40,RB3
+C04,C,2026,A,TIK1104,Otomasi Perkantoran,1,1/A,"Desilia Selvida, S.Kom, M.Kom.",desilia_selvida,Kamis,13:30,14:20,RB2
+C05,C,2026,A,TIK1106,Pengantar Teknologi Informasi,2,1/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",yudhistira_adhitya_pratama,Rabu,14:00,15:40,RB2
+C06,C,2026,A,TIK1107,Praktikum Pengantar Teknologi Informasi,2,1/A1,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",yudhistira_adhitya_pratama,Rabu,08:00,09:40,Laboratorium Komputer
+C07,C,2026,A,TIK1101,Logika Matematika,2,1/A,"Dra. Normalina Napitupulu, M.Sc.",normalina_napitupulu,Selasa,13:30,15:10,I05.2.1.7
+C08,C,2026,A,TIK1105,Praktikum Otomasi Perkantoran,2,1/A1,"Desilia Selvida, S.Kom, M.Kom.",desilia_selvida,Selasa,08:00,09:40,Laboratorium Komputer
+C09,C,2026,A,TIK1102,Dasar-Dasar Pemrograman,2,1/A,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Senin,13:30,15:10,RB2
+C10,C,2026,A,TIK1103,Praktikum Dasar - Pemrograman Dasar,2,1/A1,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Senin,08:00,09:40,Laboratorium Komputer
+D01,D,2026,B,USU1001,Manajemen Bisnis,3,1/B,"Dr. Tetty Yuliaty, S.E, M.Si.",tetty_yuliaty,Selasa,15:10,17:40,B-307
+D02,D,2026,B,USU1109,Pendidikan Pancasila,2,1/B,"Muhammad Simba Sembiring, S.E, M.Si.",muhammad_simba_sembiring,Rabu,16:10,17:50,B-307
+D03,D,2026,B,USU1101,Pendidikan Agama Islam,2,1/A,"Riza Faisal Husaini, Lc, M.Ag.",riza_faisal_husaini,Jumat,08:00,09:40,R.B.2
+D04,D,2026,B,TIK1104,Otomasi Perkantoran,1,1/B,"Desilia Selvida, S.Kom, M.Kom.",desilia_selvida,Kamis,14:20,15:10,R.B.3
+D05,D,2026,B,TIK1103,Praktikum Dasar-Dasar Pemrograman,2,1/B1,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Kamis,08:00,09:40,Laboratorium Komputer
+D06,D,2026,B,TIK1106,Pengantar Teknologi Informasi,2,1/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",yudhistira_adhitya_pratama,Kamis,12:40,14:20,R.B.3
+D07,D,2026,B,TIK1107,Praktikum Pengantar Teknologi Informasi,2,1/B1,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",yudhistira_adhitya_pratama,Rabu,10:30,12:10,Laboratorium Komputer
+D08,D,2026,B,TIK1101,Logika Matematika,2,1/B,"Dra. Normalina Napitupulu, M.Sc.",normalina_napitupulu,Selasa,10:30,12:10,I05.2.1.7
+D09,D,2026,B,TIK1102,Dasar-Dasar Pemrograman,2,1/B,"Ade Maulana, S.Kom, M.T.I.",ade_maulana,Senin,15:10,16:50,R.B.3
+D10,D,2026,B,TIK1105,Praktikum Otomasi Perkantoran,2,1/B1,"Desilia Selvida, S.Kom, M.Kom.",desilia_selvida,Senin,10:30,12:10,Laboratorium Komputer

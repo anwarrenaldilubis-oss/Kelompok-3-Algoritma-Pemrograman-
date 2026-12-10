@@ -1,0 +1,56 @@
+﻿k,langkah,simpul,warna_dicoba,keputusan,pemeriksaan_warna
+10,1,D01,1,dipilih sementara,0
+10,2,D02,1,ditolak karena konflik,1
+10,3,D02,2,dipilih sementara,1
+10,4,D03,1,ditolak karena konflik,1
+10,5,D03,2,ditolak karena konflik,2
+10,6,D03,3,dipilih sementara,2
+10,7,D04,1,ditolak karena konflik,1
+10,8,D04,2,ditolak karena konflik,2
+10,9,D04,3,ditolak karena konflik,3
+10,10,D04,4,dipilih sementara,3
+10,11,D05,1,ditolak karena konflik,1
+10,12,D05,2,ditolak karena konflik,2
+10,13,D05,3,ditolak karena konflik,3
+10,14,D05,4,ditolak karena konflik,4
+10,15,D05,5,dipilih sementara,4
+10,16,D06,1,ditolak karena konflik,1
+10,17,D06,2,ditolak karena konflik,2
+10,18,D06,3,ditolak karena konflik,3
+10,19,D06,4,ditolak karena konflik,4
+10,20,D06,5,ditolak karena konflik,5
+10,21,D06,6,dipilih sementara,5
+10,22,D07,1,ditolak karena konflik,1
+10,23,D07,2,ditolak karena konflik,2
+10,24,D07,3,ditolak karena konflik,3
+10,25,D07,4,ditolak karena konflik,4
+10,26,D07,5,ditolak karena konflik,5
+10,27,D07,6,ditolak karena konflik,6
+10,28,D07,7,dipilih sementara,6
+10,29,D08,1,ditolak karena konflik,1
+10,30,D08,2,ditolak karena konflik,2
+10,31,D08,3,ditolak karena konflik,3
+10,32,D08,4,ditolak karena konflik,4
+10,33,D08,5,ditolak karena konflik,5
+10,34,D08,6,ditolak karena konflik,6
+10,35,D08,7,ditolak karena konflik,7
+10,36,D08,8,dipilih sementara,7
+10,37,D09,1,ditolak karena konflik,1
+10,38,D09,2,ditolak karena konflik,2
+10,39,D09,3,ditolak karena konflik,3
+10,40,D09,4,ditolak karena konflik,4
+10,41,D09,5,ditolak karena konflik,5
+10,42,D09,6,ditolak karena konflik,6
+10,43,D09,7,ditolak karena konflik,7
+10,44,D09,8,ditolak karena konflik,8
+10,45,D09,9,dipilih sementara,8
+10,46,D10,1,ditolak karena konflik,1
+10,47,D10,2,ditolak karena konflik,2
+10,48,D10,3,ditolak karena konflik,3
+10,49,D10,4,ditolak karena konflik,4
+10,50,D10,5,ditolak karena konflik,5
+10,51,D10,6,ditolak karena konflik,6
+10,52,D10,7,ditolak karena konflik,7
+10,53,D10,8,ditolak karena konflik,8
+10,54,D10,9,ditolak karena konflik,9
+10,55,D10,10,dipilih sementara,9

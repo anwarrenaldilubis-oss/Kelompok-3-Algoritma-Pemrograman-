@@ -1,0 +1,6 @@
+﻿skenario,jumlah_simpul,jumlah_sisi,batas_bawah,warna_greedy,warna_backtracking,warna_dsatur,status
+A,12,66,12,12,12,12,VALID
+B,12,66,12,12,12,12,VALID
+C,10,45,10,10,10,10,VALID
+D,10,45,10,10,10,10,VALID
+gabungan,44,291,12,13,12,12,VALID

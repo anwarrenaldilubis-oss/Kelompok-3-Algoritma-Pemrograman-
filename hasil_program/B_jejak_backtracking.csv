@@ -1,0 +1,79 @@
+﻿k,langkah,simpul,warna_dicoba,keputusan,pemeriksaan_warna
+12,1,B01,1,dipilih sementara,0
+12,2,B02,1,ditolak karena konflik,1
+12,3,B02,2,dipilih sementara,1
+12,4,B03,1,ditolak karena konflik,1
+12,5,B03,2,ditolak karena konflik,2
+12,6,B03,3,dipilih sementara,2
+12,7,B04,1,ditolak karena konflik,1
+12,8,B04,2,ditolak karena konflik,2
+12,9,B04,3,ditolak karena konflik,3
+12,10,B04,4,dipilih sementara,3
+12,11,B05,1,ditolak karena konflik,1
+12,12,B05,2,ditolak karena konflik,2
+12,13,B05,3,ditolak karena konflik,3
+12,14,B05,4,ditolak karena konflik,4
+12,15,B05,5,dipilih sementara,4
+12,16,B06,1,ditolak karena konflik,1
+12,17,B06,2,ditolak karena konflik,2
+12,18,B06,3,ditolak karena konflik,3
+12,19,B06,4,ditolak karena konflik,4
+12,20,B06,5,ditolak karena konflik,5
+12,21,B06,6,dipilih sementara,5
+12,22,B07,1,ditolak karena konflik,1
+12,23,B07,2,ditolak karena konflik,2
+12,24,B07,3,ditolak karena konflik,3
+12,25,B07,4,ditolak karena konflik,4
+12,26,B07,5,ditolak karena konflik,5
+12,27,B07,6,ditolak karena konflik,6
+12,28,B07,7,dipilih sementara,6
+12,29,B08,1,ditolak karena konflik,1
+12,30,B08,2,ditolak karena konflik,2
+12,31,B08,3,ditolak karena konflik,3
+12,32,B08,4,ditolak karena konflik,4
+12,33,B08,5,ditolak karena konflik,5
+12,34,B08,6,ditolak karena konflik,6
+12,35,B08,7,ditolak karena konflik,7
+12,36,B08,8,dipilih sementara,7
+12,37,B09,1,ditolak karena konflik,1
+12,38,B09,2,ditolak karena konflik,2
+12,39,B09,3,ditolak karena konflik,3
+12,40,B09,4,ditolak karena konflik,4
+12,41,B09,5,ditolak karena konflik,5
+12,42,B09,6,ditolak karena konflik,6
+12,43,B09,7,ditolak karena konflik,7
+12,44,B09,8,ditolak karena konflik,8
+12,45,B09,9,dipilih sementara,8
+12,46,B10,1,ditolak karena konflik,1
+12,47,B10,2,ditolak karena konflik,2
+12,48,B10,3,ditolak karena konflik,3
+12,49,B10,4,ditolak karena konflik,4
+12,50,B10,5,ditolak karena konflik,5
+12,51,B10,6,ditolak karena konflik,6
+12,52,B10,7,ditolak karena konflik,7
+12,53,B10,8,ditolak karena konflik,8
+12,54,B10,9,ditolak karena konflik,9
+12,55,B10,10,dipilih sementara,9
+12,56,B11,1,ditolak karena konflik,1
+12,57,B11,2,ditolak karena konflik,2
+12,58,B11,3,ditolak karena konflik,3
+12,59,B11,4,ditolak karena konflik,4
+12,60,B11,5,ditolak karena konflik,5
+12,61,B11,6,ditolak karena konflik,6
+12,62,B11,7,ditolak karena konflik,7
+12,63,B11,8,ditolak karena konflik,8
+12,64,B11,9,ditolak karena konflik,9
+12,65,B11,10,ditolak karena konflik,10
+12,66,B11,11,dipilih sementara,10
+12,67,B12,1,ditolak karena konflik,1
+12,68,B12,2,ditolak karena konflik,2
+12,69,B12,3,ditolak karena konflik,3
+12,70,B12,4,ditolak karena konflik,4
+12,71,B12,5,ditolak karena konflik,5
+12,72,B12,6,ditolak karena konflik,6
+12,73,B12,7,ditolak karena konflik,7
+12,74,B12,8,ditolak karena konflik,8
+12,75,B12,9,ditolak karena konflik,9
+12,76,B12,10,ditolak karena konflik,10
+12,77,B12,11,ditolak karena konflik,11
+12,78,B12,12,dipilih sementara,11

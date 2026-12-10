@@ -1,0 +1,13 @@
+﻿id_kegiatan,kode_mk,mata_kuliah,kelompok,kelas_krs,dosen,slot_abstrak
+A01,TIK2101,Organisasi dan Arsitektur Komputer,A,3/A,"Dr. Syahriol Sitorus, S.Si, M.I.T.",S1
+A02,TIK2112,Praktikum Manajemen Proyek TI,A,3/A,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S2
+A03,TIK2111,Manajemen Proyek TI,A,3/A,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S3
+A04,TIK2107,Algoritma dan Pemrograman,A,3/A,"Ade Maulana, S.Kom, M.T.I.",S4
+A05,TIK2110,Interaksi Manusia dan Komputer,A,3/A,"Reza Taqyuddin, M.Kom.",S5
+A06,TIK2109,Pengantar Sistem Operasi,A,3/A,"Dra. Normalina Napitupulu, M.Sc.",S6
+A07,TIK2105,Pemrograman Web,A,3/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.; Padlian Chairi",S7
+A08,TIK2103,Struktur Data,A,3/A,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S8
+A09,TIK2108,Praktikum Algoritma dan Pemrograman,A,3/A,"Ade Maulana, S.Kom, M.T.I.",S9
+A10,TIK2104,Praktikum Struktur Data,A,3/A,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S10
+A11,TIK2102,Aljabar Linier,A,3/A,"Asima Manurung, S.Si, M.Si.",S11
+A12,TIK2106,Praktikum Pemrograman Web,A,3/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S12

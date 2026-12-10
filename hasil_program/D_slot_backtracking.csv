@@ -1,0 +1,11 @@
+﻿id_kegiatan,kode_mk,mata_kuliah,kelompok,kelas_krs,dosen,slot_abstrak
+D01,USU1001,Manajemen Bisnis,D,1/B,"Dr. Tetty Yuliaty, S.E, M.Si.",S1
+D02,USU1109,Pendidikan Pancasila,D,1/B,"Muhammad Simba Sembiring, S.E, M.Si.",S2
+D03,USU1101,Pendidikan Agama Islam,D,1/A,"Riza Faisal Husaini, Lc, M.Ag.",S3
+D04,TIK1104,Otomasi Perkantoran,D,1/B,"Desilia Selvida, S.Kom, M.Kom.",S4
+D05,TIK1103,Praktikum Dasar-Dasar Pemrograman,D,1/B1,"Ade Maulana, S.Kom, M.T.I.",S5
+D06,TIK1106,Pengantar Teknologi Informasi,D,1/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S6
+D07,TIK1107,Praktikum Pengantar Teknologi Informasi,D,1/B1,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S7
+D08,TIK1101,Logika Matematika,D,1/B,"Dra. Normalina Napitupulu, M.Sc.",S8
+D09,TIK1102,Dasar-Dasar Pemrograman,D,1/B,"Ade Maulana, S.Kom, M.T.I.",S9
+D10,TIK1105,Praktikum Otomasi Perkantoran,D,1/B1,"Desilia Selvida, S.Kom, M.Kom.",S10

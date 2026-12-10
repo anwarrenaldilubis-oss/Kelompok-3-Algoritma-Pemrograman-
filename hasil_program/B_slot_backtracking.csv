@@ -1,0 +1,13 @@
+﻿id_kegiatan,kode_mk,mata_kuliah,kelompok,kelas_krs,dosen,slot_abstrak
+B01,TIK2112,Praktikum Manajemen Proyek TI,B,3/B,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S1
+B02,TIK2111,Manajemen Proyek TI,B,3/B,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S2
+B03,TIK2101,Organisasi dan Arsitektur Komputer,B,3/B,"Dr. Syahriol Sitorus, S.Si, M.I.T.",S3
+B04,TIK2104,Praktikum Struktur Data,B,3/B,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S4
+B05,TIK2110,Interaksi Manusia dan Komputer,B,3/B,"Reza Taqyuddin, M.Kom.",S5
+B06,TIK2109,Pengantar Sistem Operasi,B,3/B,"Dra. Normalina Napitupulu, M.Sc.",S6
+B07,TIK2108,Praktikum Algoritma dan Pemrograman,B,3/B,"Ade Maulana, S.Kom, M.T.I.",S7
+B08,TIK2103,Struktur Data,B,3/B,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S8
+B09,TIK2105,Pemrograman Web,B,3/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.; Padlian Chairi",S9
+B10,TIK2106,Praktikum Pemrograman Web,B,3/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S10
+B11,TIK2102,Aljabar Linier,B,3/B,"Asima Manurung, S.Si, M.Si.",S11
+B12,TIK2107,Algoritma dan Pemrograman,B,3/B,"Ade Maulana, S.Kom, M.T.I.",S12

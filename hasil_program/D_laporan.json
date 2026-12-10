@@ -1,0 +1,101 @@
+{
+  "skenario": "D",
+  "sumber": "Empat KRS contoh: 2025 Kom A/B, 2026 Kom A/B",
+  "metode": "Satu simpul per entri KRS; konflik jika KRS sama atau dosen sama",
+  "jumlah_simpul": 10,
+  "jumlah_sisi": 45,
+  "batas_bawah_dari_klik_krs": 10,
+  "hasil": {
+    "Greedy": {
+      "jumlah_warna": 10,
+      "warna": {
+        "D01": 1,
+        "D02": 2,
+        "D03": 3,
+        "D04": 4,
+        "D05": 5,
+        "D06": 6,
+        "D07": 7,
+        "D08": 8,
+        "D09": 9,
+        "D10": 10
+      },
+      "operasi": {
+        "percobaan_warna": 55,
+        "pemeriksaan_warna_tetangga": 210
+      },
+      "verifikasi": {
+        "valid": true,
+        "simpul_tanpa_warna": [],
+        "nilai_warna_tidak_sah": {},
+        "sisi_berkonflik": [],
+        "sisi_diperiksa": 45
+      },
+      "uji_batas_warna": []
+    },
+    "Backtracking": {
+      "jumlah_warna": 10,
+      "warna": {
+        "D01": 1,
+        "D02": 2,
+        "D03": 3,
+        "D04": 4,
+        "D05": 5,
+        "D06": 6,
+        "D07": 7,
+        "D08": 8,
+        "D09": 9,
+        "D10": 10
+      },
+      "operasi": {
+        "panggilan_rekursif": 11,
+        "percobaan_warna": 55,
+        "pemeriksaan_warna_tetangga": 210
+      },
+      "verifikasi": {
+        "valid": true,
+        "simpul_tanpa_warna": [],
+        "nilai_warna_tidak_sah": {},
+        "sisi_berkonflik": [],
+        "sisi_diperiksa": 45
+      },
+      "uji_batas_warna": [
+        {
+          "batas_k": 10,
+          "valid": true,
+          "percobaan_warna": 55,
+          "pemeriksaan_warna": 210
+        }
+      ]
+    },
+    "DSATUR": {
+      "jumlah_warna": 10,
+      "warna": {
+        "D01": 1,
+        "D02": 2,
+        "D03": 3,
+        "D04": 4,
+        "D05": 5,
+        "D06": 6,
+        "D07": 7,
+        "D08": 8,
+        "D09": 9,
+        "D10": 10
+      },
+      "operasi": {
+        "pemeriksaan_saturasi": 495,
+        "perbandingan_prioritas": 45,
+        "percobaan_warna": 55,
+        "pemeriksaan_warna_tetangga": 210
+      },
+      "verifikasi": {
+        "valid": true,
+        "simpul_tanpa_warna": [],
+        "nilai_warna_tidak_sah": {},
+        "sisi_berkonflik": [],
+        "sisi_diperiksa": 45
+      },
+      "uji_batas_warna": []
+    }
+  }
+}

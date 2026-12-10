@@ -1,0 +1,45 @@
+﻿id_kegiatan,kode_mk,mata_kuliah,kelompok,kelas_krs,dosen,slot_abstrak
+A01,TIK2101,Organisasi dan Arsitektur Komputer,A,3/A,"Dr. Syahriol Sitorus, S.Si, M.I.T.",S10
+A02,TIK2112,Praktikum Manajemen Proyek TI,A,3/A,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S6
+A03,TIK2111,Manajemen Proyek TI,A,3/A,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S7
+A04,TIK2107,Algoritma dan Pemrograman,A,3/A,"Ade Maulana, S.Kom, M.T.I.",S1
+A05,TIK2110,Interaksi Manusia dan Komputer,A,3/A,"Reza Taqyuddin, M.Kom.",S11
+A06,TIK2109,Pengantar Sistem Operasi,A,3/A,"Dra. Normalina Napitupulu, M.Sc.",S5
+A07,TIK2105,Pemrograman Web,A,3/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.; Padlian Chairi",S2
+A08,TIK2103,Struktur Data,A,3/A,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S8
+A09,TIK2108,Praktikum Algoritma dan Pemrograman,A,3/A,"Ade Maulana, S.Kom, M.T.I.",S3
+A10,TIK2104,Praktikum Struktur Data,A,3/A,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S9
+A11,TIK2102,Aljabar Linier,A,3/A,"Asima Manurung, S.Si, M.Si.",S12
+A12,TIK2106,Praktikum Pemrograman Web,A,3/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S4
+B01,TIK2112,Praktikum Manajemen Proyek TI,B,3/B,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S3
+B02,TIK2111,Manajemen Proyek TI,B,3/B,"Zulhamsyah Fachrurrazi Nasution, S.Kom, M.MSI.",S5
+B03,TIK2101,Organisasi dan Arsitektur Komputer,B,3/B,"Dr. Syahriol Sitorus, S.Si, M.I.T.",S12
+B04,TIK2104,Praktikum Struktur Data,B,3/B,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S6
+B05,TIK2110,Interaksi Manusia dan Komputer,B,3/B,"Reza Taqyuddin, M.Kom.",S9
+B06,TIK2109,Pengantar Sistem Operasi,B,3/B,"Dra. Normalina Napitupulu, M.Sc.",S1
+B07,TIK2108,Praktikum Algoritma dan Pemrograman,B,3/B,"Ade Maulana, S.Kom, M.T.I.",S2
+B08,TIK2103,Struktur Data,B,3/B,"Dr. Mohammad Andri Budiman, S.T, M.Comp.Sc, M.E.M.",S10
+B09,TIK2105,Pemrograman Web,B,3/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.; Padlian Chairi",S7
+B10,TIK2106,Praktikum Pemrograman Web,B,3/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S8
+B11,TIK2102,Aljabar Linier,B,3/B,"Asima Manurung, S.Si, M.Si.",S11
+B12,TIK2107,Algoritma dan Pemrograman,B,3/B,"Ade Maulana, S.Kom, M.T.I.",S4
+C01,USU1001,Manajemen Bisnis,C,1/A,"Dr. Dra. Nisrul Irawati, MBA.",S8
+C02,USU1109,Pendidikan Pancasila,C,1/A,"Gary Timothy Hasian Purba, S.IP, M.IP.",S9
+C03,USU1102,Pendidikan Agama Protestan,C,1/A,"Ance Marintan D. Sitohang, S.P, M.Div, M.Th.",S10
+C04,TIK1104,Otomasi Perkantoran,C,1/A,"Desilia Selvida, S.Kom, M.Kom.",S2
+C05,TIK1106,Pengantar Teknologi Informasi,C,1/A,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S1
+C06,TIK1107,Praktikum Pengantar Teknologi Informasi,C,1/A1,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S3
+C07,TIK1101,Logika Matematika,C,1/A,"Dra. Normalina Napitupulu, M.Sc.",S4
+C08,TIK1105,Praktikum Otomasi Perkantoran,C,1/A1,"Desilia Selvida, S.Kom, M.Kom.",S7
+C09,TIK1102,Dasar-Dasar Pemrograman,C,1/A,"Ade Maulana, S.Kom, M.T.I.",S5
+C10,TIK1103,Praktikum Dasar - Pemrograman Dasar,C,1/A1,"Ade Maulana, S.Kom, M.T.I.",S6
+D01,USU1001,Manajemen Bisnis,D,1/B,"Dr. Tetty Yuliaty, S.E, M.Si.",S4
+D02,USU1109,Pendidikan Pancasila,D,1/B,"Muhammad Simba Sembiring, S.E, M.Si.",S9
+D03,USU1101,Pendidikan Agama Islam,D,1/A,"Riza Faisal Husaini, Lc, M.Ag.",S10
+D04,TIK1104,Otomasi Perkantoran,D,1/B,"Desilia Selvida, S.Kom, M.Kom.",S1
+D05,TIK1103,Praktikum Dasar-Dasar Pemrograman,D,1/B1,"Ade Maulana, S.Kom, M.T.I.",S7
+D06,TIK1106,Pengantar Teknologi Informasi,D,1/B,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S5
+D07,TIK1107,Praktikum Pengantar Teknologi Informasi,D,1/B1,"Yudhistira Adhitya Pratama, S.Kom, M.Kom.",S6
+D08,TIK1101,Logika Matematika,D,1/B,"Dra. Normalina Napitupulu, M.Sc.",S2
+D09,TIK1102,Dasar-Dasar Pemrograman,D,1/B,"Ade Maulana, S.Kom, M.T.I.",S8
+D10,TIK1105,Praktikum Otomasi Perkantoran,D,1/B1,"Desilia Selvida, S.Kom, M.Kom.",S3
